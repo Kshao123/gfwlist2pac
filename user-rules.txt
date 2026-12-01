@@ -26,6 +26,9 @@
 ||lobehub.com
 ||gptnb.ai
 
+||anyrouter.top
+||agentrouter.org
+
 ||chat.ksh7.com
 
 !||clerk.chat.ksh7.com
