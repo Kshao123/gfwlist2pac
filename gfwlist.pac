@@ -1,6 +1,6 @@
 /**
  * genpac 2.1.0 https://github.com/Kshao123/gfwlist2pac
- * Generated: 2026-11-30 01:33:19
+ * Generated: 2026-12-01 05:54:36
  * GFWList Last-Modified: 2026-11-27 10:49:03
  * GFWList From: local[/home/runner/work/gfwlist2pac/gfwlist2pac/gfwlist/gfwlist.txt]
  */
@@ -15,7 +15,9 @@ var rules = [
             "zhihu.com"
         ],
         [
+            "agentrouter.org",
             "anthropic.com",
+            "anyrouter.top",
             "chatboxai.app",
             "chatgpt.com",
             "claude.ai",
