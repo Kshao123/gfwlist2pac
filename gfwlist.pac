@@ -1,7 +1,7 @@
 /**
  * genpac 2.1.0 https://github.com/Kshao123/gfwlist2pac
- * Generated: 2026-12-03 20:15:22
- * GFWList Last-Modified: 2026-11-27 10:49:03
+ * Generated: 2026-12-05 02:00:12
+ * GFWList Last-Modified: 2026-12-04 09:44:13
  * GFWList From: local[/home/runner/work/gfwlist2pac/gfwlist2pac/gfwlist/gfwlist.txt]
  */
 
@@ -3044,6 +3044,7 @@ var rules = [
             "python.com.tw",
             "qbittorrent.org",
             "qcloud.com",
+            "qgcmz.com",
             "qgirl.com.tw",
             "qi-gong.me",
             "qianbai.tw",
@@ -4040,6 +4041,7 @@ var rules = [
             "w-pool.com",
             "w3s.link",
             "waffle1999.com",
+            "waifulabs.com",
             "wainao.me",
             "walletconnect.com",
             "walletconnect.org",
@@ -4248,6 +4250,7 @@ var rules = [
             "xn--noss43i.com",
             "xn--oiq.cc",
             "xn--p8j9a0d9c9a.xn--q9jyb4c",
+            "xn--tiq30f9x7a5ym3tz.com",
             "xn--u2u927b.com",
             "xn--vuqv2cf7wzyig79c.com",
             "xnpool.com",
