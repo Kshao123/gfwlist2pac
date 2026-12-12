@@ -1,7 +1,7 @@
 /**
  * genpac 2.1.0 https://github.com/Kshao123/gfwlist2pac
- * Generated: 2026-12-11 09:49:57
- * GFWList Last-Modified: 2026-12-04 09:44:13
+ * Generated: 2026-12-12 10:15:05
+ * GFWList Last-Modified: 2026-12-11 10:07:29
  * GFWList From: local[/home/runner/work/gfwlist2pac/gfwlist2pac/gfwlist/gfwlist.txt]
  */
 
@@ -565,6 +565,7 @@ var rules = [
             "businessinsider.com",
             "businesstoday.com.tw",
             "busu.org",
+            "buygpt.pro",
             "buzzorange.com",
             "buzzsprout.com",
             "bvpn.com",
@@ -792,6 +793,7 @@ var rules = [
             "codeskulptor.org",
             "cofacts.tw",
             "coffeemanga.to",
+            "cohere.com",
             "coinbase.com",
             "coinbene.com",
             "coinex.com",
