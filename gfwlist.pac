@@ -1,7 +1,7 @@
 /**
  * genpac 2.1.0 https://github.com/Kshao123/gfwlist2pac
- * Generated: 2026-12-17 00:59:52
- * GFWList Last-Modified: 2026-12-11 10:07:29
+ * Generated: 2026-12-17 22:59:57
+ * GFWList Last-Modified: 2026-12-17 13:58:08
  * GFWList From: local[/home/runner/work/gfwlist2pac/gfwlist2pac/gfwlist/gfwlist.txt]
  */
 
@@ -2505,6 +2505,7 @@ var rules = [
             "mobatek.net",
             "mobile01.com",
             "mobileways.de",
+            "mobilism.org",
             "moby.to",
             "mod.io",
             "modernchinastudies.org",
