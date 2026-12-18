@@ -1,7 +1,7 @@
 /**
  * genpac 2.1.0 https://github.com/Kshao123/gfwlist2pac
- * Generated: 2026-12-17 22:59:57
- * GFWList Last-Modified: 2026-12-17 13:58:08
+ * Generated: 2026-12-18 23:00:31
+ * GFWList Last-Modified: 2026-12-18 13:58:24
  * GFWList From: local[/home/runner/work/gfwlist2pac/gfwlist2pac/gfwlist/gfwlist.txt]
  */
 
@@ -1077,6 +1077,7 @@ var rules = [
             "eff.org",
             "efksoft.com",
             "efukt.com",
+            "ehgt.org",
             "eic-av.com",
             "eireinikotaerukai.com",
             "eksisozluk.com",
@@ -2085,6 +2086,7 @@ var rules = [
             "itemfix.com",
             "itiger.com",
             "itigerup.com",
+            "itsacg.com",
             "itshidden.com",
             "itweet.net",
             "iuhrdf.org",
@@ -2662,6 +2664,7 @@ var rules = [
             "nftstorage.link",
             "ng.mil",
             "nga.mil",
+            "nhentai.com",
             "nhentai.net",
             "nic.gov",
             "nicoseiga.jp",
